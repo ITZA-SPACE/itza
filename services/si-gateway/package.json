@@ -15,17 +15,17 @@
     "clean": "rm -rf dist coverage .wrangler"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "5.20261110.1",
-    "@vitest/coverage-v8": "5.1.0",
-    "vitest": "5.1.0",
-    "wrangler": "4.160.1"
+    "@cloudflare/workers-types": "5.20261129.1",
+    "@vitest/coverage-v8": "5.1.2",
+    "vitest": "5.1.2",
+    "wrangler": "4.169.0"
   },
   "dependencies": {
-    "@ai-sdk/google": "4.0.118",
-    "@ai-sdk/groq": "4.0.81",
-    "@ai-sdk/mcp": "2.0.97",
+    "@ai-sdk/google": "4.0.128",
+    "@ai-sdk/groq": "4.0.88",
+    "@ai-sdk/mcp": "2.0.106",
     "@itza/ui-kit": "workspace:*",
-    "ai": "7.0.170",
+    "ai": "7.0.184",
     "zod": "4.6.7"
   }
 }
