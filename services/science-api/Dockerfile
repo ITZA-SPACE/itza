@@ -3,7 +3,7 @@
 # Build from the repository root (data-sources.yaml lives there):
 #   docker build -f services/science-api/Dockerfile .
 
-FROM ghcr.io/astral-sh/uv:0.13-python3.13-trixie-slim AS builder
+FROM ghcr.io/astral-sh/uv:0.14-python3.13-trixie-slim AS builder
 ENV UV_COMPILE_BYTECODE=1 UV_LINK_MODE=copy UV_PYTHON_DOWNLOADS=0
 WORKDIR /app
 RUN --mount=type=cache,target=/root/.cache/uv \
